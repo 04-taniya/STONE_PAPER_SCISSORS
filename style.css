@@ -1,0 +1,97 @@
+*{
+   margin:0;
+   padding: 0; 
+}
+h1{
+    background-color: rgb(21, 7, 48);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    text-align: center;
+    color: aliceblue;
+    
+    
+}
+hr{
+    background-color: rgb(102, 190, 214);
+    border: 3px solid black;
+    
+}
+body{
+    background-color: #801378;
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+
+}
+.choice:hover{
+      transform: scale(1.1);
+      background-color: rgb(226, 144, 171);
+     cursor: pointer;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit:cover ;
+    border-radius: 2rem;
+    border-color: rgb(38, 177, 184) ;
+           
+}
+.games{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:3rem;
+    margin-top:50px;
+}
+.score{
+    
+
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;
+  padding: 10px 20px;
+  margin: 7cqb auto;
+  width: 300px; 
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: 3px solid darkblue;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+#user,#comp{
+    font-size: 4rem;
+    color: rgb(14, 14, 14);
+    text-align: center;
+}
+.msg-con{
+    
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+}
+#msg{
+    height: 100%;
+    width: 30%;
+    display: inline-block;
+    background-color: beige;
+    color: black;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;  
+    margin-top: 1rem;
+    border: 3px solid black;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+
+
